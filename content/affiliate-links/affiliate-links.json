@@ -1,0 +1,38 @@
+[
+  {
+    "id": "okx-main",
+    "exchangeSlug": "okx",
+    "url": "",
+    "campaign": "placeholder-home",
+    "enabled": false,
+    "disclosure": "合作/返佣链接待配置，内容不构成投资建议。",
+    "regionNotes": "需核验地区限制。"
+  },
+  {
+    "id": "binance-main",
+    "exchangeSlug": "binance",
+    "url": "",
+    "campaign": "placeholder-home",
+    "enabled": false,
+    "disclosure": "合作/返佣链接待配置，内容不构成投资建议。",
+    "regionNotes": "需核验地区限制。"
+  },
+  {
+    "id": "bybit1221-main",
+    "exchangeSlug": "bybit",
+    "url": "",
+    "campaign": "placeholder-home",
+    "enabled": false,
+    "disclosure": "合作/返佣链接待配置，内容不构成投资建议。",
+    "regionNotes": "需核验地区限制。"
+  },
+  {
+    "id": "bybit-main",
+    "exchangeSlug": "bybit",
+    "url": "",
+    "campaign": "placeholder-home",
+    "enabled": false,
+    "disclosure": "合作/返佣链接待配置，内容不构成投资建议。",
+    "regionNotes": "需核验地区限制。"
+  }
+]

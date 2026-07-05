@@ -1,0 +1,533 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(124, 92, 255, 0.14), transparent 30rem),
+    radial-gradient(circle at top right, rgba(27, 199, 212, 0.12), transparent 28rem),
+    #f7f9fc;
+  color: #0b1020;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(124, 92, 255, 0.18);
+}
+
+.wealth-snap-shell {
+  position: relative;
+  height: 100svh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(124, 92, 255, 0.34), transparent 28rem),
+    radial-gradient(circle at 80% 20%, rgba(27, 199, 212, 0.24), transparent 24rem),
+    linear-gradient(135deg, #050713 0%, #0b1020 48%, #10172a 100%);
+}
+
+.wealth-section {
+  position: relative;
+  display: grid;
+  min-height: 100svh;
+  scroll-snap-align: start;
+  place-items: center;
+  gap: 2rem;
+  overflow: hidden;
+  padding: clamp(5.5rem, 8vw, 7rem) clamp(2rem, 5vw, 5rem) clamp(2rem, 5vw, 5rem);
+  color: white;
+}
+
+.wealth-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(circle at center, black, transparent 74%);
+}
+
+.wealth-hero {
+  grid-template-columns: 1fr;
+}
+
+.wealth-content {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 760px);
+}
+
+.wealth-content.narrow {
+  width: min(100%, 880px);
+  text-align: center;
+}
+
+.wealth-content.hero-centered {
+  width: min(100%, 1280px);
+  text-align: center;
+}
+
+.wealth-kicker {
+  margin: 0 0 1.1rem;
+  color: #9bdcff;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.wealth-content h1,
+.wealth-content h2 {
+  margin: 0;
+  color: white;
+  font-weight: 950;
+  letter-spacing: -0.07em;
+}
+
+.wealth-content h1 {
+  font-size: clamp(3.6rem, 9vw, 8.2rem);
+  line-height: 1.06;
+}
+
+.wealth-content h2 {
+  font-size: clamp(2.8rem, 7vw, 6.2rem);
+  line-height: 1.14;
+}
+
+.gradient-text {
+  background: linear-gradient(95deg, #ffffff 0%, #9bdcff 32%, #a78bfa 68%, #ffffff 100%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-shift 8s ease-in-out infinite;
+}
+
+.gradient-text.warm {
+  background-image: linear-gradient(95deg, #fff7ed 0%, #facc15 30%, #7dd3fc 62%, #c4b5fd 100%);
+}
+
+.wealth-lead {
+  margin: 1.5rem 0 0;
+  max-width: 680px;
+  color: rgba(226, 232, 240, 0.86);
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.85;
+}
+
+.wealth-content.narrow .wealth-lead {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.wealth-content.hero-centered .wealth-lead,
+.wealth-content.hero-centered .wealth-disclosure {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.wealth-content.hero-centered h1 {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.wealth-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+.wealth-actions.centered-actions,
+.wealth-content.hero-centered .wealth-actions {
+  justify-content: center;
+}
+
+.wealth-actions.compact {
+  position: relative;
+  z-index: 3;
+  justify-content: center;
+  margin-top: 0;
+}
+
+.wealth-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.25rem;
+  border-radius: 999px;
+  padding: 0 1.35rem;
+  font-size: 0.95rem;
+  font-weight: 900;
+  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+}
+
+.wealth-button:hover {
+  transform: translateY(-3px);
+}
+
+.wealth-button.primary {
+  background: white;
+  color: #070a14;
+  box-shadow: 0 24px 70px rgba(124, 92, 255, 0.22);
+}
+
+.wealth-button.secondary {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  backdrop-filter: blur(18px);
+}
+
+.wealth-disclosure {
+  margin-top: 1rem;
+  max-width: 560px;
+  color: rgba(203, 213, 225, 0.72);
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+.wealth-stage {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  width: min(100%, 980px);
+  min-height: auto;
+  align-items: stretch;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.floating-glass-card,
+.value-tile,
+.orbit-card,
+.exchange-spotlight,
+.cms-preview {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.07));
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(20px);
+}
+
+.floating-glass-card {
+  position: relative;
+  width: min(100%, 300px);
+  border-radius: 2rem;
+  padding: 1.25rem;
+  color: white;
+  animation: float-card 7s ease-in-out infinite;
+}
+
+.floating-glass-card span,
+.value-tile span,
+.orbit-card span,
+.exchange-spotlight span {
+  color: rgba(219, 234, 254, 0.72);
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.floating-glass-card strong,
+.value-tile strong,
+.orbit-card strong,
+.exchange-spotlight strong {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 1.65rem;
+  line-height: 1;
+}
+
+.floating-glass-card p,
+.value-tile p,
+.exchange-spotlight p {
+  margin: 0.85rem 0 0;
+  color: rgba(226, 232, 240, 0.75);
+  line-height: 1.7;
+}
+
+.card-alpha {
+  transform: none;
+}
+
+.card-beta {
+  transform: none;
+  animation-delay: -2s;
+}
+
+.card-gamma {
+  transform: none;
+  animation-delay: -4s;
+}
+
+.motion-orb {
+  position: absolute;
+  z-index: 0;
+  width: 34rem;
+  height: 34rem;
+  border-radius: 999px;
+  filter: blur(38px);
+  opacity: 0.78;
+  animation: orb-drift 14s ease-in-out infinite alternate;
+}
+
+.orb-one {
+  left: -10rem;
+  top: -10rem;
+  background: rgba(124, 92, 255, 0.42);
+}
+
+.orb-two {
+  right: -11rem;
+  top: 4rem;
+  background: rgba(27, 199, 212, 0.32);
+  animation-delay: -5s;
+}
+
+.orb-three {
+  right: 8%;
+  bottom: -14rem;
+  background: rgba(250, 204, 21, 0.24);
+}
+
+.orb-four {
+  left: 8%;
+  bottom: -12rem;
+  background: rgba(167, 139, 250, 0.34);
+}
+
+.motion-grid {
+  position: absolute;
+  inset: -30%;
+  z-index: 0;
+  background: conic-gradient(from 180deg at 50% 50%, transparent, rgba(124, 92, 255, 0.25), transparent, rgba(27, 199, 212, 0.22), transparent);
+  filter: blur(36px);
+  opacity: 0.9;
+  animation: slow-spin 30s linear infinite;
+}
+
+.value-tiles,
+.exchange-stage {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  width: min(100%, 1100px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.value-tile,
+.exchange-spotlight {
+  min-height: 220px;
+  border-radius: 2rem;
+  padding: 1.5rem;
+}
+
+.dark-panel {
+  background:
+    radial-gradient(circle at 50% 45%, rgba(124, 92, 255, 0.3), transparent 28rem),
+    linear-gradient(135deg, #020617, #111827 52%, #0f172a);
+}
+
+.stack-orbit {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  width: min(100%, 980px);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.orbit-card {
+  min-height: 180px;
+  border-radius: 999px;
+  padding: 1.35rem 1rem;
+  text-align: center;
+}
+
+.exchange-stage {
+  margin-top: -1rem;
+}
+
+.exchange-spotlight:nth-child(2) {
+  transform: translateY(-1.5rem);
+}
+
+.final-panel {
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.75fr);
+  background:
+    radial-gradient(circle at 15% 20%, rgba(27, 199, 212, 0.28), transparent 26rem),
+    radial-gradient(circle at 80% 85%, rgba(124, 92, 255, 0.34), transparent 28rem),
+    #070a14;
+}
+
+.final-panel .wealth-content {
+  text-align: center;
+}
+
+.final-panel .wealth-lead {
+  max-width: 880px;
+  margin-left: auto;
+  margin-right: auto;
+  white-space: nowrap;
+}
+
+.final-panel .wealth-actions {
+  justify-content: center;
+}
+
+.cms-preview {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 440px);
+  border-radius: 2rem;
+  padding: 1rem;
+}
+
+.cms-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 1rem;
+  color: rgba(226, 232, 240, 0.82);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cms-row:last-child {
+  border-bottom: 0;
+}
+
+.cms-row.head {
+  color: white;
+  font-weight: 900;
+}
+
+.cms-row b {
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.11);
+  padding: 0.4rem 0.7rem;
+  color: white;
+  font-size: 0.78rem;
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes float-card {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -18px; }
+}
+
+@keyframes orb-drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(2rem, -1.5rem, 0) scale(1.08); }
+}
+
+@keyframes slow-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 980px) {
+  .wealth-snap-shell {
+    scroll-snap-type: y proximity;
+  }
+
+  .wealth-hero,
+  .final-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .wealth-section {
+    min-height: auto;
+    padding: 5.5rem 1.25rem 4rem;
+    scroll-snap-align: start;
+  }
+
+  .wealth-stage {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .floating-glass-card {
+    width: min(100%, 360px);
+  }
+
+  .card-alpha {
+    transform: none;
+  }
+
+  .card-beta {
+    transform: none;
+  }
+
+  .card-gamma {
+    transform: none;
+  }
+
+  .value-tiles,
+  .exchange-stage,
+  .stack-orbit {
+    grid-template-columns: 1fr;
+  }
+
+  .exchange-spotlight:nth-child(2) {
+    transform: none;
+  }
+
+  .final-panel .wealth-lead,
+  .cms-row {
+    white-space: normal;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wealth-snap-shell {
+    scroll-behavior: auto;
+  }
+
+  .gradient-text,
+  .floating-glass-card,
+  .motion-orb,
+  .motion-grid {
+    animation: none;
+  }
+
+  .wealth-button {
+    transition: none;
+  }
+}
+
+*,
+*::before,
+*::after {
+  letter-spacing: 0 !important;
+}

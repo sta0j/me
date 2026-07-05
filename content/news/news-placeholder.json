@@ -1,0 +1,14 @@
+[
+  {
+    "id": "news-placeholder",
+    "title": "快讯功能规划中",
+    "source": "manual",
+    "sourceUrl": "",
+    "category": "market",
+    "severity": "normal",
+    "publishedAt": "",
+    "summary": "首版仅预留快讯数据结构，后续可接入来源审核、Telegram 推送和风险提醒。",
+    "relatedAssets": [],
+    "status": "draft"
+  }
+]

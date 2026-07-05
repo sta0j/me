@@ -1,0 +1,74 @@
+[
+  {
+    "term": "比特币",
+    "slug": "bitcoin",
+    "shortDefinition": "一种去中心化数字资产。",
+    "plainLanguageExplanation": "可以把比特币理解为一种不依赖单一公司或银行发行的网络原生资产。",
+    "category": "加密基础",
+    "difficulty": "入门",
+    "relatedTerms": [
+      "区块链",
+      "钱包"
+    ]
+  },
+  {
+    "term": "区块链",
+    "slug": "blockchain",
+    "shortDefinition": "一种按时间顺序记录数据的分布式账本。",
+    "plainLanguageExplanation": "它像一本多人共同维护的账本，每次记录都很难被单方面篡改。",
+    "category": "加密基础",
+    "difficulty": "入门",
+    "relatedTerms": [
+      "比特币",
+      "链上"
+    ]
+  },
+  {
+    "term": "KYC",
+    "slug": "kyc",
+    "shortDefinition": "身份认证流程。",
+    "plainLanguageExplanation": "交易所为了遵守规则，可能要求用户提交身份证明、地址或人脸验证。",
+    "category": "交易所",
+    "difficulty": "入门",
+    "relatedTerms": [
+      "交易所",
+      "地区限制"
+    ]
+  },
+  {
+    "term": "Maker/Taker",
+    "slug": "maker-taker",
+    "shortDefinition": "两种交易撮合角色，对应不同费率。",
+    "plainLanguageExplanation": "挂单提供流动性通常叫 Maker，吃掉已有挂单通常叫 Taker。",
+    "category": "交易",
+    "difficulty": "进阶",
+    "relatedTerms": [
+      "手续费",
+      "现货交易"
+    ]
+  },
+  {
+    "term": "资金费率",
+    "slug": "funding-rate",
+    "shortDefinition": "永续合约多空之间定期支付的费用。",
+    "plainLanguageExplanation": "它用于让合约价格尽量贴近现货价格，可能增加持仓成本。",
+    "category": "合约",
+    "difficulty": "进阶",
+    "relatedTerms": [
+      "合约交易",
+      "杠杆"
+    ]
+  },
+  {
+    "term": "返佣",
+    "slug": "rebate",
+    "shortDefinition": "通过合作链接注册或交易后可能产生的佣金或手续费返还。",
+    "plainLanguageExplanation": "返佣不等于收益承诺，也不代表交易更安全，具体规则要以交易所官方页面为准。",
+    "category": "返佣",
+    "difficulty": "入门",
+    "relatedTerms": [
+      "交易所",
+      "手续费"
+    ]
+  }
+]

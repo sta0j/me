@@ -1,0 +1,90 @@
+[
+  {
+    "title": "交易所选择：新手如何开始第一步",
+    "slug": "how-to-choose-crypto-exchange",
+    "audience": "beginner",
+    "category": "交易所",
+    "tags": [
+      "新手入门",
+      "交易所",
+      "安全"
+    ],
+    "summary": "从安全、费用、KYC、地区限制和风险提示五个角度理解交易所选择。",
+    "affiliateLinks": true,
+    "riskLevel": "medium",
+    "status": "published",
+    "lastReviewed": "待运营核验",
+    "readingMinutes": 5,
+    "body": [
+      "新手选择交易所前，先确认自己是否理解账户安全、身份认证、现货交易和合约风险。不要因为返佣或活动奖励而跳过基础判断。",
+      "比较交易所时，可以先看五件事：平台服务地区、KYC 要求、现货与合约产品、手续费结构、官方风险披露。",
+      "返佣只是费用或活动层面的安排，不代表平台更安全，也不构成收益承诺。真实活动和比例应以交易所官方页面为准。"
+    ]
+  },
+  {
+    "title": "钱包安全：保护账户前先理解私钥",
+    "slug": "wallet-security-basics",
+    "audience": "beginner",
+    "category": "安全",
+    "tags": [
+      "钱包",
+      "私钥",
+      "安全"
+    ],
+    "summary": "用普通语言解释私钥、助记词、交易所账户和常见骗局。",
+    "affiliateLinks": false,
+    "riskLevel": "medium",
+    "status": "published",
+    "lastReviewed": "待运营核验",
+    "readingMinutes": 4,
+    "body": [
+      "钱包安全的核心是：谁掌握私钥或助记词，谁就能控制链上资产。任何要求你交出助记词的人都不可信。",
+      "交易所账户和链上钱包不同。交易所更像托管账户，链上钱包更像你自己保管钥匙的账户。",
+      "常见风险包括假客服、钓鱼网站、恶意插件、假空投和冒充官方人员。新手应优先学习识别链接和保护二次验证。"
+    ]
+  },
+  {
+    "title": "返佣机制：手续费返还不等于无风险福利",
+    "slug": "crypto-rebate-explained",
+    "audience": "both",
+    "category": "返佣",
+    "tags": [
+      "返佣",
+      "手续费",
+      "披露"
+    ],
+    "summary": "解释返佣、邀请奖励、开户链接和合作披露之间的关系。",
+    "affiliateLinks": true,
+    "riskLevel": "medium",
+    "status": "published",
+    "lastReviewed": "待运营核验",
+    "readingMinutes": 5,
+    "body": [
+      "返佣通常来自交易所的邀请或联盟计划，可能表现为手续费返还、邀请奖励或活动权益。",
+      "不同交易所、地区、账户状态和活动周期会影响返佣规则。页面展示的信息必须定期核验，并以官方说明为准。",
+      "用户应该把返佣看成费用优化，而不是投资理由。是否交易、交易什么、承担多少风险，都需要单独判断。"
+    ]
+  },
+  {
+    "title": "合约风险：杠杆如何放大亏损",
+    "slug": "futures-risk-basics",
+    "audience": "advanced",
+    "category": "交易",
+    "tags": [
+      "合约",
+      "杠杆",
+      "风险"
+    ],
+    "summary": "解释合约、杠杆、强平和资金费率的基础风险。",
+    "affiliateLinks": false,
+    "riskLevel": "high",
+    "status": "published",
+    "lastReviewed": "待运营核验",
+    "readingMinutes": 6,
+    "body": [
+      "合约交易允许用户用较少保证金控制更大名义仓位，因此盈利和亏损都会被放大。",
+      "当亏损接近保证金承受范围时，仓位可能被强制平仓。高杠杆会让价格的小幅波动变成巨大账户波动。",
+      "进阶用户还需要理解资金费率、标记价格、维持保证金和极端行情下的流动性风险。"
+    ]
+  }
+]

@@ -1,0 +1,155 @@
+[
+  {
+    "slug": "okx",
+    "name": "OKX",
+    "logo": {
+      "type": "placeholder",
+      "alt": "OKX logo"
+    },
+    "status": "published",
+    "suitableFor": [
+      "新手现货用户",
+      "进阶交易者",
+      "需要 Web3 钱包入口的用户"
+    ],
+    "products": [
+      "现货",
+      "合约",
+      "理财",
+      "Web3 钱包",
+      "跟单"
+    ],
+    "affiliate": {
+      "enabled": false,
+      "linkId": "okx-main",
+      "disclosureRequired": true,
+      "rebateSummary": "开户链接和返佣比例待运营配置，以官方活动页面为准。",
+      "lastVerifiedLabel": "待运营核验"
+    },
+    "fees": {
+      "spot": "以 OKX 官方费率页为准",
+      "futures": "以 OKX 官方费率页为准"
+    },
+    "kyc": {
+      "required": "unknown",
+      "notes": "不同地区和功能可能要求不同等级身份认证"
+    },
+    "regions": {
+      "restricted": [],
+      "notes": "地区限制需以官方条款为准"
+    },
+    "riskNotes": [
+      "加密资产波动剧烈",
+      "合约与杠杆产品可能导致快速亏损",
+      "活动规则可能变化"
+    ],
+    "officialLinks": {
+      "homepage": "https://www.okx.com/",
+      "fees": "https://www.okx.com/fees",
+      "terms": "https://www.okx.com/help/terms-of-service",
+      "risk": "https://www.okx.com/help/risk-disclosure-statement"
+    }
+  },
+  {
+    "slug": "binance",
+    "name": "Binance",
+    "logo": {
+      "type": "placeholder",
+      "alt": "Binance logo"
+    },
+    "status": "published",
+    "suitableFor": [
+      "资产范围需求较多的用户",
+      "进阶现货用户",
+      "需要多产品入口的用户"
+    ],
+    "products": [
+      "现货",
+      "合约",
+      "理财",
+      "Launchpad",
+      "Web3 钱包"
+    ],
+    "affiliate": {
+      "enabled": false,
+      "linkId": "binance-main",
+      "disclosureRequired": true,
+      "rebateSummary": "开户链接和返佣比例待运营配置，以官方活动页面为准。",
+      "lastVerifiedLabel": "待运营核验"
+    },
+    "fees": {
+      "spot": "以 Binance 官方费率页为准",
+      "futures": "以 Binance 官方费率页为准"
+    },
+    "kyc": {
+      "required": "unknown",
+      "notes": "部分功能可能要求身份认证和地区资格"
+    },
+    "regions": {
+      "restricted": [],
+      "notes": "地区限制需以官方条款为准"
+    },
+    "riskNotes": [
+      "平台服务会因地区政策不同而变化",
+      "高风险产品不适合零基础用户直接使用",
+      "返佣活动需核验有效期"
+    ],
+    "officialLinks": {
+      "homepage": "https://www.binance.com/",
+      "fees": "https://www.binance.com/en/fee/trading",
+      "terms": "https://www.binance.com/en/terms",
+      "risk": "https://www.binance.com/en/risk-warning"
+    }
+  },
+  {
+    "slug": "bybit",
+    "name": "Bybit",
+    "logo": {
+      "type": "placeholder",
+      "alt": "Bybit logo"
+    },
+    "status": "published",
+    "suitableFor": [
+      "进阶交易者",
+      "关注衍生品的用户",
+      "需要活动入口的用户"
+    ],
+    "products": [
+      "现货",
+      "合约",
+      "跟单",
+      "理财",
+      "Web3"
+    ],
+    "affiliate": {
+      "enabled": false,
+      "linkId": "bybit-main",
+      "disclosureRequired": true,
+      "rebateSummary": "开户链接和返佣比例待运营配置，以官方活动页面为准。",
+      "lastVerifiedLabel": "待运营核验"
+    },
+    "fees": {
+      "spot": "以 Bybit 官方费率页为准",
+      "futures": "以 Bybit 官方费率页为准"
+    },
+    "kyc": {
+      "required": "unknown",
+      "notes": "部分功能可能要求身份认证"
+    },
+    "regions": {
+      "restricted": [],
+      "notes": "地区限制需以官方条款为准"
+    },
+    "riskNotes": [
+      "衍生品风险高",
+      "活动奖励规则可能随时间变化",
+      "请先理解资金费率和强平机制"
+    ],
+    "officialLinks": {
+      "homepage": "https://www.bybit.com/",
+      "fees": "https://www.bybit.com/en/fee-rate/",
+      "terms": "https://www.bybit.com/en/help-center/article/Bybit-Terms-of-Service",
+      "risk": "https://www.bybit.com/en/help-center/"
+    }
+  }
+]

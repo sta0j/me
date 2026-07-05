@@ -272,7 +272,7 @@ export default function AdminPage() {
           <p className="text-sm font-bold text-cyan-200">Freedom Ascent CMS</p>
           <h1 className="mt-3 text-3xl font-black">后台登录</h1>
           <p className="mt-3 text-sm leading-7 text-white/62">
-            请输入后台密码后管理文章、交易所、返佣链接、术语和 FAQ。本地测试默认密码为 `freedom-admin-2026`。
+            请输入后台密码后管理文章、交易所、返佣链接、术语和 FAQ。线上部署必须在 Vercel 环境变量中设置 `CMS_ADMIN_PASSWORD`。
           </p>
           <label className="mt-6 block text-sm font-bold text-white">后台密码</label>
           <input

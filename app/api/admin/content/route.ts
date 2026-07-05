@@ -15,11 +15,15 @@ const contentFiles = {
 } as const;
 
 type ContentType = keyof typeof contentFiles;
-const fallbackPassword = "freedom-admin-2026";
+const localFallbackPassword = "freedom-admin-2026";
 
 function isAuthorized(request: NextRequest) {
-  const expectedPassword = process.env.CMS_ADMIN_PASSWORD || fallbackPassword;
+  const expectedPassword = process.env.CMS_ADMIN_PASSWORD || (process.env.NODE_ENV === "development" ? localFallbackPassword : "");
   const providedPassword = request.headers.get("x-cms-password") ?? "";
+
+  if (!expectedPassword) {
+    return false;
+  }
 
   return providedPassword === expectedPassword;
 }
